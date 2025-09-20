@@ -40,7 +40,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImage
 
-
+//
 @Composable
 fun EventMapScreen(viewModel: EventViewModel) {
     val context = LocalContext.current
